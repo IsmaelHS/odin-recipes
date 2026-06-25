@@ -1,0 +1,34 @@
+body {
+  background-color: rgb(208, 255, 207);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.card {
+  width: 500px;
+  background-color: white;
+  margin: 16px auto;
+  padding: 16px;
+}
+
+.recipe {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+div p {
+  margin: 0;
+}
+
+.description {
+  background-color: rgb(230, 255, 247);
+  margin: 0 auto;
+  padding: 10px 12px;
+}
+
+h2 {
+  text-align: center;
+}
